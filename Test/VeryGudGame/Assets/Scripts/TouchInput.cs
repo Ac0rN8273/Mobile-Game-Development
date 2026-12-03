@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem.EnhancedTouch;
@@ -7,6 +8,7 @@ public class TouchInput : MonoBehaviour
 {
     public GameObject PlayerTouchArea;
     private Vector3 TouchPos;
+    public Boolean HoldingDrink = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

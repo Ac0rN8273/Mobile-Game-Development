@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem.EnhancedTouch;
 using Touch = UnityEngine.InputSystem.EnhancedTouch.Touch; //To avoid errors
@@ -8,6 +9,7 @@ public class TouchInputForTaps : MonoBehaviour
 
     public AudioSource tapPouring;
     public AudioClip PourSound;
+    public TouchInput hd;
 
     private void Awake()
     {
@@ -16,7 +18,7 @@ public class TouchInputForTaps : MonoBehaviour
 
     void Start()
     {
-
+        hd = GameObject.FindWithTag("Player").GetComponent<TouchInput>();
     }
 
     protected void OnEnable()
@@ -32,11 +34,11 @@ public class TouchInputForTaps : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && hd.HoldingDrink == false)
         {
             tapPouring.PlayOneShot(PourSound);
             Debug.Log("Touches Tap");
-            Handheld.Vibrate();
+            hd.HoldingDrink = true;
         }
 
     }

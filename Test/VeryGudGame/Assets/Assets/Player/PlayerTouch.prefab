@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5786593838461496556}
   - component: {fileID: -4665233746607065883}
   - component: {fileID: -2869621012020600883}
+  - component: {fileID: -7128665565161362519}
   m_Layer: 0
   m_Name: PlayerTouch
   m_TagString: Untagged
@@ -46,6 +47,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchInput
   PlayerTouchArea: {fileID: 5431586234373245483, guid: 4cdebf291e8aedb4a92ad646b8145aeb, type: 3}
+  HoldingDrink: 0
 --- !u!61 &-2869621012020600883
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -92,3 +94,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &-7128665565161362519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2543237927074114724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 940a78e99b905d549bfcc3df7651c87c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnCustomers
+  CustomerType: {fileID: 7899237217123915969, guid: 675bcc6fddb5cf547819ced0c765d1ab, type: 3}
+  CustomerAmount: 1
+  SpawnTime: 0

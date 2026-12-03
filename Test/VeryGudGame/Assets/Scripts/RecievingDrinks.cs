@@ -5,6 +5,13 @@ public class RecievingDrinks : MonoBehaviour
 {
     public AudioSource MoneyRecieving;
     public AudioClip MoneySound;
+    public TouchInput hd2;
+
+    private void Start()
+    {
+        hd2 = GameObject.FindWithTag("Player").GetComponent<TouchInput>();
+    }
+
 
     private void Awake()
     {
@@ -18,11 +25,12 @@ public class RecievingDrinks : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && hd2.HoldingDrink == true)
         {
             MoneyRecieving.PlayOneShot(MoneySound);
             Debug.Log("Serves Drink");
             Handheld.Vibrate();
+            hd2.HoldingDrink = false;
         }
 
     }

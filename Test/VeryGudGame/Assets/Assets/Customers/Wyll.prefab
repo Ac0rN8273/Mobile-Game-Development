@@ -280,3 +280,5 @@ MonoBehaviour:
   MoneyRecieving: {fileID: 4305541499069126492}
   MoneySound: {fileID: 8300000, guid: dd32edc564f846d4cbd40af7c1d53c74, type: 3}
   hd2: {fileID: -4665233746607065883, guid: d74084922a46dcb4eaa4d877206b635b, type: 3}
+  TimerDuration: 15
+  ca: {fileID: 8545344271632638726, guid: 21600dba7744ded4a81a0e5721d712c1, type: 3}

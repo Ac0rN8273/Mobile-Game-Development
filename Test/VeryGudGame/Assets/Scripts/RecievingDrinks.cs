@@ -9,10 +9,12 @@ public class RecievingDrinks : MonoBehaviour
     public TouchInput hd2;
     public float TimerDuration = 15;
     private float Timer;
+    public SpawnCustomers ca;
 
     private void Start()
     {
         hd2 = GameObject.FindWithTag("Player").GetComponent<TouchInput>();
+        ca = GameObject.FindWithTag("CustomerSpawner").GetComponent<SpawnCustomers>();
         Timer = TimerDuration;
     }
 
@@ -30,6 +32,7 @@ public class RecievingDrinks : MonoBehaviour
             Timer = 0;
             Debug.Log("The customer gets tired of waiting and leaves");
             Destroy(this.gameObject);
+            ca.CustomerAmount -= ca.CustomerAmount;
         }
     }
 
@@ -52,6 +55,7 @@ public class RecievingDrinks : MonoBehaviour
             Handheld.Vibrate();
             hd2.HoldingDrink = false;
             Destroy(this.gameObject);
+            ca.CustomerAmount -= ca.CustomerAmount;
         }
 
     }

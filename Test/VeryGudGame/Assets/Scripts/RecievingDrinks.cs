@@ -35,7 +35,9 @@ public class RecievingDrinks : MonoBehaviour
             Debug.Log("The customer gets tired of waiting and leaves");
             Destroy(this.gameObject);
             ca.CustomerAmount -= ca.CustomerAmount;
-            HP.PlayerHP -= HP.PlayerHP;
+            HP.PlayerHP = HP.PlayerHP - 1;;
+            Debug.Log("Player Loses Respect with Customers");
+            Debug.Log(HP.PlayerHP);
         }
     }
 

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: -2869621012020600883}
   - component: {fileID: -7128665565161362519}
   - component: {fileID: 1410243179926027146}
+  - component: {fileID: 5283712983655160137}
   m_Layer: 0
   m_Name: PlayerTouch
   m_TagString: Untagged
@@ -123,3 +124,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
   PlayerHP: 6
+--- !u!114 &5283712983655160137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2543237927074114724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4c8fe34c8211634dae5c404299485c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StarRating
+  StarScore: 0

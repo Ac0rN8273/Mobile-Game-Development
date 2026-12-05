@@ -10,12 +10,14 @@ public class RecievingDrinks : MonoBehaviour
     public float TimerDuration = 15;
     private float Timer;
     public SpawnCustomers ca;
+    public PlayerHealth HP;
 
     private void Start()
     {
         hd2 = GameObject.FindWithTag("Player").GetComponent<TouchInput>();
         ca = GameObject.FindWithTag("CustomerSpawner").GetComponent<SpawnCustomers>();
         Timer = TimerDuration;
+        HP = GameObject.FindWithTag("Player").GetComponent<PlayerHealth>();
     }
 
     private void Update()
@@ -33,6 +35,7 @@ public class RecievingDrinks : MonoBehaviour
             Debug.Log("The customer gets tired of waiting and leaves");
             Destroy(this.gameObject);
             ca.CustomerAmount -= ca.CustomerAmount;
+            HP.PlayerHP -= HP.PlayerHP;
         }
     }
 

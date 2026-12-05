@@ -68,6 +68,7 @@ public class RecievingDrinks : MonoBehaviour
             ca.CustomerAmount -= ca.CustomerAmount;
             ss.StarScoreReal = ss.StarScoreReal + (0.1f * (TimerDuration - Timer));
             Money = Money + 3.95f;
+            Debug.Log(Money);
             Debug.Log(ss.StarScoreReal);
         }
 

@@ -13,19 +13,27 @@ public class UserInterface : MonoBehaviour
 	public Image Star1, Star2, Star3, Star4, Star5;
     public Sprite HeartFull, HeartHalf, HeartEmpty;
 	public Sprite StarFull, StarHalf, StarEmpty;
+	public TextMeshProUGUI MoneyText;
+	public RecievingDrinks mt;
+	public float MoneyDisplayText;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         HP = GameObject.FindWithTag("Player").GetComponent<PlayerHealth>();
 		ss = GameObject.FindWithTag("Player").GetComponent<StarRating>();
+		mt = GameObject.FindWithTag("Customer").GetComponent<RecievingDrinks>();
     }
 
     // Update is called once per frame
     void Update()
     {
+		MoneyDisplayText = mt.Money;
+
+		MoneyText.text = "£ " + (MoneyDisplayText.ToString());	
+
         int Health = HP.PlayerHP;
-		int Star = ss.StarScore;
+		float Star = ss.StarScore;
 
 		//Limits Health
         Health = Health < 6 ? Health : 6;

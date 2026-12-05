@@ -39,6 +39,7 @@ public class TouchInputForTaps : MonoBehaviour
             tapPouring.PlayOneShot(PourSound);
             Debug.Log("Touches Tap");
             hd.HoldingDrink = true;
+            Handheld.Vibrate();
         }
 
     }

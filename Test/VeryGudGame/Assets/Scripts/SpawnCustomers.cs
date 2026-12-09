@@ -32,7 +32,7 @@ public class SpawnCustomers : MonoBehaviour
 
     IEnumerator SpawningCustomers()
     {
-        CustomerAmount += 1;
+        CustomerAmount = CustomerAmount + 1;
         Debug.Log("New Customer Is Coming");
         SpawnTime = UnityEngine.Random.Range(2, 5);
         yield return new WaitForSeconds(SpawnTime);

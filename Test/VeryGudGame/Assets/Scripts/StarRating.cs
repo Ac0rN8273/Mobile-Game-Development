@@ -17,7 +17,7 @@ public class StarRating : MonoBehaviour
 		StarScore = Mathf.Round(StarScoreReal);
 		if (StarScore >= 10)
 		{
-			//Invoke("LoadGameWon", 1.2f);
+			//Invoke("LoadGameWon", 0.5f);
 		}
 	}
 

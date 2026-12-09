@@ -17,6 +17,6 @@ public class StartGame : MonoBehaviour
 
     public void LoadGame()
     {
-        SceneManager.LoadScene("GameScene");
+        SceneManager.LoadScene("PlayScene");
     }
 }

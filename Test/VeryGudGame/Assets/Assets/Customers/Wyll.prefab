@@ -283,3 +283,5 @@ MonoBehaviour:
   TimerDuration: 15
   ca: {fileID: 8545344271632638726, guid: 21600dba7744ded4a81a0e5721d712c1, type: 3}
   HP: {fileID: 1410243179926027146, guid: d74084922a46dcb4eaa4d877206b635b, type: 3}
+  ss: {fileID: 5283712983655160137, guid: d74084922a46dcb4eaa4d877206b635b, type: 3}
+  Money: 0

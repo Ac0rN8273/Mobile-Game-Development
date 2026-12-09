@@ -18,12 +18,12 @@ public class PlayerHealth: MonoBehaviour
 	{
 		if (PlayerHP <= 0)
 		{
-			//Invoke("LoadGameOver", 1.2f);
+			Invoke("LoadGameOver", 1.2f);
 		}
 	}
 
 	void LoadGameOver()
 	{
-		//SceneManager.LoadScene("GameOver");
+		SceneManager.LoadScene("GameOver");
 	}
 }

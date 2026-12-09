@@ -1118,7 +1118,6 @@ GameObject:
   - component: {fileID: 1736406601}
   - component: {fileID: 1736406600}
   - component: {fileID: 1736406599}
-  - component: {fileID: 1736406603}
   - component: {fileID: 1736406604}
   m_Layer: 5
   m_Name: Canvas
@@ -1218,38 +1217,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!114 &1736406603
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1736406598}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 948f2fd387a4b2247ab52b50343c27f2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UserInterface
-  Health: 6
-  HP: {fileID: 1410243179926027146, guid: d74084922a46dcb4eaa4d877206b635b, type: 3}
-  ss: {fileID: 5283712983655160137, guid: d74084922a46dcb4eaa4d877206b635b, type: 3}
-  Heart1: {fileID: 0}
-  Heart2: {fileID: 0}
-  Heart3: {fileID: 0}
-  Star1: {fileID: 0}
-  Star2: {fileID: 0}
-  Star3: {fileID: 0}
-  Star4: {fileID: 0}
-  Star5: {fileID: 0}
-  HeartFull: {fileID: -6257049767260136898, guid: b7a6d43a3086eb546bbb0eaaf698584f, type: 3}
-  HeartHalf: {fileID: -1764542800410537142, guid: 936466f72654d0449b628a4cf58d7015, type: 3}
-  HeartEmpty: {fileID: 7368919782890938363, guid: 9fe277920c833b9478e6e6e4efb943da, type: 3}
-  StarFull: {fileID: 507724395706842932, guid: 7d980568f70844941b64716e773c8d4b, type: 3}
-  StarHalf: {fileID: 3482649990034453983, guid: 52dc5587ab481b449b6060e8a89424b0, type: 3}
-  StarEmpty: {fileID: -4226169585822237892, guid: 5dd093e0d1d8943469e510cac8da4d53, type: 3}
-  MoneyText: {fileID: 0}
-  mt: {fileID: 7358548898294277694, guid: 675bcc6fddb5cf547819ced0c765d1ab, type: 3}
-  MoneyDisplayText: 0
 --- !u!114 &1736406604
 MonoBehaviour:
   m_ObjectHideFlags: 0

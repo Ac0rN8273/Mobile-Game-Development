@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class StarRating : MonoBehaviour
 {
@@ -17,12 +18,12 @@ public class StarRating : MonoBehaviour
 		StarScore = Mathf.Round(StarScoreReal);
 		if (StarScore >= 10)
 		{
-			//Invoke("LoadGameWon", 0.5f);
+			Invoke("LoadGameWon", 0.5f);
 		}
 	}
 
 	void LoadGameWon()
 	{
-		//SceneManager.LoadScene("GameWon");
+		SceneManager.LoadScene("GameWon");
 	}
 }

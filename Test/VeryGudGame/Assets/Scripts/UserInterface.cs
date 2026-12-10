@@ -6,7 +6,7 @@ using UnityEngine.Rendering;
 
 public class UserInterface : MonoBehaviour
 {
-    public int Health;
+    public float Health;
     public PlayerHealth HP;
 	public StarRating ss;
     public Image Heart1, Heart2, Heart3;
@@ -32,7 +32,7 @@ public class UserInterface : MonoBehaviour
 
 		MoneyText.text = "£ " + (MoneyDisplayText.ToString());	
 
-        int Health = HP.PlayerHP;
+        float Health = HP.PlayerHP;
 		float Star = ss.StarScore;
 
 		//Limits Health

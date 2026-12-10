@@ -17,6 +17,7 @@ public class StartGame : MonoBehaviour
 
     public void LoadGame()
     {
+        Handheld.Vibrate();
         SceneManager.LoadScene("PlayScene");
     }
 }

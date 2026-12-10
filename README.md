@@ -3,7 +3,7 @@
 MILESTONE 3 RELEASE:-
 
 INSTALLATION GUIDE:-
-To be Added
+Download the build from unity, then open the project in unity. Build and run the project from the File tab or with CRTL + B while your android device is plugged into your computer with a data cable and developer settings turned on while the computer has permission to upload to your phone.
 
 ASSETS USED:-
 
@@ -22,6 +22,6 @@ https://www.youtube.com/watch?v=xWMQIozp6YE&t=321s
 
 KNOWN BUGS:-
 
-Customers on Wrong Layer (One too High) - TO BE FIXED NEXT BUILD
-Money Only Updating Once - TO BE FIXED NEXT BUILD
+Customers on Wrong Layer (One too High) - FIXED COMMIT 5d5dc3f
+Money Not Updating - TO BE FIXED NEXT BUILD
 Constructor for Score Element Not Being Recongised - TO BE FIXED AS SOON AS POSSIBLE

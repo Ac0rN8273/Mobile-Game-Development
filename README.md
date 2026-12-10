@@ -2,6 +2,9 @@
 
 MILESTONE 3 RELEASE:-
 
+Unity 6000.3.27f2
+Build Version 1.3
+
 INSTALLATION GUIDE:-
 Download the build from unity, then open the project in unity. Build and run the project from the File tab or with CRTL + B while your android device is plugged into your computer with a data cable and developer settings turned on while the computer has permission to upload to your phone.
 

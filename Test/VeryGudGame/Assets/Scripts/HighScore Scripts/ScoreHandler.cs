@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor.Tilemaps;
 
 public class ScoreHandler : MonoBehaviour
 {
@@ -11,6 +12,11 @@ public class ScoreHandler : MonoBehaviour
 
 	private void Start () 
 	{
+		if (FindObjectsByType<ScoreHandler>(FindObjectsSortMode.None).Length > 1)
+		{
+			Destroy(gameObject);
+		}
+		DontDestroyOnLoad(gameObject);
 		LoadScores ();
 	}
 

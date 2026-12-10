@@ -10,7 +10,12 @@ public class HighScore : MonoBehaviour
     [SerializeField] Transform ElementWrapper;
 
     List<GameObject> UIElements = new List<GameObject> ();
-    
+
+    public void Awake()
+    {
+        panel.SetActive (false);
+    }
+
     public void ShowPanel()
     {
         panel.SetActive (true);

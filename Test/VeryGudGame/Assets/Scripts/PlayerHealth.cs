@@ -30,7 +30,7 @@ public class PlayerHealth: MonoBehaviour
 	{
 		Handheld.Vibrate();
 		ScoreAchieved = (((PlayerHP * mt.Money) * 100) / (ScoreTime / 1000));
-		ScoreHandler.AddScoreIfPossible (new ScoreElement1(ScoreAchieved));
+        FindFirstObjectByType<ScoreHandler>().AddScoreIfPossible(new ScoreElement1(ScoreAchieved));
 		SceneManager.LoadScene("GameOver");
 	}
 

@@ -1,7 +1,7 @@
 Library: C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --platform=Android
 --minimum-os-version=
---backend=burst-llvm-19
+--backend=burst-llvm-23
 --target=ARMV8A_AARCH64
 --global-safety-checks-setting=Off
 --meta-data-generation=False
@@ -10,7 +10,7 @@ Library: C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGu
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Temp\Burst
---key-folder=C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/PlaybackEngines/AndroidPlayer
+--key-folder=C:/Program Files/Unity/Hub/Editor/6000.3.27f2/Editor/Data/PlaybackEngines/AndroidPlayer
 --decode-folder=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Library\Burst
 --output=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
@@ -117,7 +117,7 @@ Library: C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGu
 --method=Unity.Jobs.IJobExtensions+JobStruct`1[[Unity.Collections.NativeStream+ConstructJob, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(Unity.Collections.NativeStream+ConstructJob&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)--b78f808503c8b5fe97a83e833bd5871d
 --platform=Android
 --minimum-os-version=
---backend=burst-llvm-19
+--backend=burst-llvm-23
 --target=ARMV8A_AARCH64
 --global-safety-checks-setting=Off
 --disable-safety-checks
@@ -128,7 +128,7 @@ Library: C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGu
 --float-mode=Fast
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Temp\Burst
---key-folder=C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/PlaybackEngines/AndroidPlayer
+--key-folder=C:/Program Files/Unity/Hub/Editor/6000.3.27f2/Editor/Data/PlaybackEngines/AndroidPlayer
 --decode-folder=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Library\Burst
 --output=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
@@ -137,7 +137,7 @@ Library: C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGu
 --method=Unity.Jobs.IJobForExtensions+ForJobStruct`1[[UnityEngine.Rendering.Universal.TileRangeExpansionJob, Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Rendering.Universal.TileRangeExpansionJob&, Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)--adceb2156d08d59afc9749dc2521fd2b
 --platform=Android
 --minimum-os-version=
---backend=burst-llvm-19
+--backend=burst-llvm-23
 --target=ARMV8A_AARCH64
 --global-safety-checks-setting=Off
 --meta-data-generation=False
@@ -146,7 +146,7 @@ Library: C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGu
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
 --temp-folder=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Temp\Burst
---key-folder=C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/PlaybackEngines/AndroidPlayer
+--key-folder=C:/Program Files/Unity/Hub/Editor/6000.3.27f2/Editor/Data/PlaybackEngines/AndroidPlayer
 --decode-folder=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Library\Burst
 --output=C:\Users\S25111653\Documents\GitHub\Mobile-Game-Development\Test\VeryGudGame\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
